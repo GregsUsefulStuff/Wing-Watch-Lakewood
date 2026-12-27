@@ -1,1 +1,127 @@
-{"site":{"name":"Lakewood","radius_km":32.2,"lat":45.3,"lng":-88.52},"generated":"2026-01-01T00:00:00+00:00","window_days":14,"baseline_years":8,"groups":[]}
+{
+ "site": {
+  "name": "Lakewood",
+  "tagline": "who's new in the Northwoods?",
+  "lat": 45.3008,
+  "lng": -88.5233,
+  "radius_miles": 20,
+  "theme": {
+   "sky": "#a9d6e5",
+   "accent": "#3f7d58",
+   "birds": [
+    "#3b6fb6",
+    "#d4572a",
+    "#c58a00",
+    "#7b4fc4"
+   ]
+  },
+  "radius_km": 32.2
+ },
+ "generated": "2026-12-27T16:43:30+00:00",
+ "window_days": 14,
+ "baseline_years": 8,
+ "groups": [
+  {
+   "id": "birds",
+   "label": "Birds",
+   "emoji": "🐦",
+   "recent_species_total": 1,
+   "items": [
+    {
+     "taxon_id": 18463,
+     "sci": "Sphyrapicus varius",
+     "common": "Yellow-bellied Sapsucker",
+     "flags": [
+      "off_season"
+     ],
+     "baseline_count": 5,
+     "recent_count": 1,
+     "sources": [
+      "inat"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294094189/medium.jpeg",
+      "attribution": "(c) scaup, some rights reserved (CC BY)",
+      "license": "cc-by"
+     },
+     "sightings": [
+      {
+       "source": "inat",
+       "date": "2026-12-15",
+       "place": "Wabeno, WI, US",
+       "lat": 45.3788533333,
+       "lng": -88.4624333333,
+       "url": "https://www.inaturalist.org/observations/420417863",
+       "quality": "research",
+       "obscured": false
+      }
+     ],
+     "latest": "2026-12-15",
+     "first_flagged": "2026-12-27"
+    },
+    {
+     "taxon_id": null,
+     "sci": "Megaceryle alcyon",
+     "common": "Belted Kingfisher",
+     "flags": [
+      "notable"
+     ],
+     "baseline_count": null,
+     "recent_count": 0,
+     "sources": [
+      "ebird"
+     ],
+     "photo": {
+      "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244248986/medium.jpg",
+      "attribution": "(c) Dave Roberts, some rights reserved (CC BY-NC), uploaded by Dave Roberts",
+      "license": "cc-by-nc"
+     },
+     "sightings": [
+      {
+       "source": "ebird",
+       "date": "2026-12-21",
+       "time": "2026-12-21 07:51",
+       "place": "Thunder Mountain Base Camp",
+       "lat": 45.289597,
+       "lng": -88.253391,
+       "count": 1,
+       "url": "https://ebird.org/checklist/S418626582",
+       "quality": "confirmed"
+      }
+     ],
+     "code": "belkin1",
+     "latest": "2026-12-21",
+     "first_flagged": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "mammals",
+   "label": "Mammals",
+   "emoji": "🦌",
+   "recent_species_total": 0,
+   "items": []
+  },
+  {
+   "id": "herps",
+   "label": "Reptiles & amphibians",
+   "emoji": "🐸",
+   "recent_species_total": 0,
+   "items": []
+  },
+  {
+   "id": "fish",
+   "label": "Fish",
+   "emoji": "🐟",
+   "recent_species_total": 0,
+   "items": []
+  },
+  {
+   "id": "bugs",
+   "label": "Insects & spiders",
+   "emoji": "🦋",
+   "recent_species_total": 0,
+   "items": []
+  }
+ ]
+}
