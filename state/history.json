@@ -1,10 +1,14 @@
 {
  "birds:sphyrapicus varius": {
   "first_flagged": "2026-12-27",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "birds:megaceryle alcyon": {
   "first_flagged": "2026-12-27",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
+ },
+ "birds:cygnus buccinator": {
+  "first_flagged": "2026-12-29",
+  "last_seen": "2026-12-29"
  }
 }
